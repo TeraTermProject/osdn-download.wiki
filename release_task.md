@@ -23,7 +23,7 @@ trunk, branches/4-stable の両方で対応する案件
 
 |ID|チケット名|ボール|備考|判断|
 | - | ------- | ---- | -- | -- |
-|[#40995](https://osdn.net/projects/ttssh2/ticket/40995)|Can't login if motd from server after username|[相談中](https://osdn.net/projects/ttssh2/ticket/46471#comment:1412:46471:1675781857)|SSH パケットが 1024 より長いと続きが読まれないために起こっている・認証だけの問題ではないはず<br>SSHログインできないのはまずい・できれば直ってほしい<br>認証の時のworkaroundはある（サーバ側の/etc/motdを編集してbannerを短くする・sshd_configでbannerをなくす etc）|影響大？|
+|[#40995](https://osdn.net/projects/ttssh2/ticket/40995)|Can't login if motd from server after username|[相談中](https://osdn.net/projects/ttssh2/ticket/46471#comment:1412:46471:1675781857)|SSH パケットが 1024 より長いと続きが読まれないために起こっている・認証だけの問題ではないはず<br>SSHログインできないのはまずい・できれば直ってほしい<br>認証の時のworkaroundはある（サーバ側の/etc/motdを編集してbannerを短くする・sshd_configでbannerをなくす etc）|影響大？他で言われたことはない気がする|
 |[#36109](https://osdn.net/projects/ttssh2/ticket/36109)|rsa-sha2-256, rsa-sha2-512公開鍵アルゴリズムのサポート|いわもとさん|修正済み・未対応残件あり|
 |[#40669](https://osdn.net/projects/ttssh2/ticket/40669)|treeコマンドで文字化けする|いわもとさん|変換する文字がこれだけでよいか要確認|
 |[#40495](https://osdn.net/projects/ttssh2/ticket/40495)|Q & A の充実|要英訳|一区切りした|
