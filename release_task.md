@@ -45,8 +45,8 @@ trunk, branches/4-stable の両方で対応する案件
 |[#43508](https://osdn.net/projects/ttssh2/ticket/43508)|develop.txtの整理|いわもとさん|ほぼ修正済み・trunk は SDK/CIツールについての記述が必要？<br>全員で「リリースはCIツールでよい」の確認はできていない|
 |[#45438](https://osdn.net/projects/ttssh2/ticket/45438)|新しいホスト鍵をknown_hostsに記録しなかった場合にもホスト鍵の更新を確認される|いわもとさん|再現手順わからず|
 |[#45436](https://osdn.net/projects/ttssh2/ticket/45436)|ホスト鍵の通知を自動で受け入れる/無視する設定|いわもとさん|すでに存在する設定項目 [UpdateHostkeys](https://ttssh2.osdn.jp/manual/4/ja/menu/setup-ssh.html#UpdateHostkeys)とは別の設定ですか？|
-|[#46476](https://osdn.net/projects/ttssh2/ticket/46476)|ログデフォルトファイル名に strftime が正しく置換されない||ログ関係|
-|[#46392](https://osdn.net/projects/ttssh2/ticket/46392)|ログファイルのファイル名反映タイミング||ログ関係|
+|[#46476](https://osdn.net/projects/ttssh2/ticket/46476)|ログデフォルトファイル名に strftime が正しく置換されない||ログ関係,完了|
+|[#46392](https://osdn.net/projects/ttssh2/ticket/46392)|ログファイルのファイル名反映タイミング||ログ関係,完了|
 |[#45591](https://osdn.net/projects/ttssh2/ticket/45591)|KEXのClient Secretの記録|いわもとさん|記録する機能は作成済み・「気付いている問題」があるらしい|
 |[#45439](https://osdn.net/projects/ttssh2/ticket/45439)|知っているホスト鍵のアルゴリズムを優先する|いわもとさん|「やめたほうがいい」と言われている|
 |[#43655](https://osdn.net/projects/ttssh2/ticket/43655)|SSH2 KEX アルゴリズムと RFC 9142|いわもとさん|デフォルトで無効にするKEX種類を要検討|
