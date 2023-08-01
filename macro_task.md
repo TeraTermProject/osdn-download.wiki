@@ -10,11 +10,11 @@ ttmdef.h で定義されている
   - ttmparse.cpp 内の次の関数を直せば全対応できそう
     - GetIdentifier()
     - GetLabelName()
-  - [#39729 変数名の長さの上限について]
 - 文字列変数に格納できる文字長上限 (MaxStrLen)
   - 512バイト(文字列終端'\0'含む)
   - 内部の文字変数の保管領域の上限を撤廃(r8696)
   - まだあちこちに上限が残っているので対応は時間かかりそう
+    - Tera Term 本体との DDE 通信でも MaxStrLen が使われていたはず（ttermpro.exe にも影響あり）
   - [#40992 マクロの仕様  MaxNameLen と文字列変数の文字数上限の検証結果]
 - 1行の長さ(MaxLineLen)
   - 1024バイト
