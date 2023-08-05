@@ -20,6 +20,25 @@ ttmdef.h で定義されている
   - 1024バイト
   - まだ見切れていない
 
+## 長さ・位置・文字コードを扱うコマンド [ttssh2-dev 658](https://osdn.net/projects/ttssh2/lists/archive/dev/2023-August/000657.html)
+
+- 長さ
+  - Tera Term 4.x ではバイト数
+  - Tera Term 5.x でもバイト数
+  - 今後変更される見通し
+
+- 長さ・位置が関係するコマンド
+  - strcopy
+  - strinsert
+  - strremove
+  - strreplace
+  - strlen
+  - strmatch
+- 文字コードを扱っているコマンド
+  - str2code
+  - code2str
+
+
 ### 関連チケット
 
 - [#39729 変数名の長さの上限について]
