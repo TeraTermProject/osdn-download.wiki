@@ -20,12 +20,12 @@ ttmdef.h で定義されている
   - 1024バイト
   - まだ見切れていない
 
-## 長さ・位置・文字コードを扱うコマンド [ttssh2-dev 658](https://osdn.net/projects/ttssh2/lists/archive/dev/2023-August/000657.html)
+## 長さ・位置・文字コードを扱うコマンド ... [ttssh2-dev 658](https://osdn.net/projects/ttssh2/lists/archive/dev/2023-August/000657.html)
 
 - 長さ
   - Tera Term 4.x ではバイト数
   - Tera Term 5.x でもバイト数
-  - 今後変更される見通し
+    - 5.1 以降で変更される見通し
 
 - 長さ・位置が関係するコマンド
   - strcopy
