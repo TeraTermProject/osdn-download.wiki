@@ -14,8 +14,6 @@ OSDN が激重なので[元ページ](https://osdn.net/projects/ttssh2/wiki/rele
 
 |ID|チケット名|ボール|備考|判断|
 | - | ------- | ---- | -- | -- |
-|[#47944](https://osdn.net/projects/ttssh2/ticket/47944)|CVE-2022-4450 の影響|確認中|メールにも ticket にもレスポンスなし|↓により解消されるはず|
-||OpenSSL 1.1.1v||[8/1リリース予定](https://twitter.com/ttdoda/status/1684489369221210113)|決定事項の「最新を使う」に従う|
 |[#47320](https://osdn.net/projects/ttssh2/ticket/47320)|SCP受信が全ファイル内容をバッファしている？||4-stableのDebugでのみ発生<br>書き込みするssh_scp_receive_thread()になぜか来ない|Debugのみ→優先度低|
 
 # milestone: Tera Term 4.107 & 5.0
@@ -41,7 +39,6 @@ trunk, branches/4-stable の両方で対応する案件
 |[#48317](https://osdn.net/projects/ttssh2/ticket/48317)|5.0を機に変えるデフォルト値|||ここでやるべき|
 |[#44709](https://osdn.net/projects/ttssh2/ticket/44709)|鍵生成のデフォルトの変更|いわもとさん|デフォルトの鍵種類を要検討|切りが良い|
 |[#40992](https://osdn.net/projects/ttssh2/ticket/40992)|マクロの仕様変更に関するドキュメント変更||5.0までのマクロ仕様変更のまとめが必要|マクロを書くユーザへの影響大|
-|[#48415](https://osdn.net/projects/ttssh2/ticket/48415)|LibreSSL 3.7.3|||決定事項の「最新を使う」に従う|
 |[#43508](https://osdn.net/projects/ttssh2/ticket/43508)|develop.txtの整理|いわもとさん|ほぼ修正済み・trunk は SDK/CIツールについての記述が必要？<br>全員で「リリースはCIツールでよい」の確認はできていない|
 |[#45438](https://osdn.net/projects/ttssh2/ticket/45438)|新しいホスト鍵をknown_hostsに記録しなかった場合にもホスト鍵の更新を確認される|いわもとさん|再現手順わからず|
 |[#45436](https://osdn.net/projects/ttssh2/ticket/45436)|ホスト鍵の通知を自動で受け入れる/無視する設定|いわもとさん|すでに存在する設定項目 [UpdateHostkeys](https://ttssh2.osdn.jp/manual/4/ja/menu/setup-ssh.html#UpdateHostkeys)とは別の設定ですか？|
