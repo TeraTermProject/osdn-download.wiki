@@ -48,7 +48,7 @@ trunk, branches/4-stable の両方で対応する案件
 |[#45439](https://osdn.net/projects/ttssh2/ticket/45439)|知っているホスト鍵のアルゴリズムを優先する|いわもとさん|「やめたほうがいい」と言われている|
 |[#46504](https://osdn.net/projects/ttssh2/ticket/46504)|Visual Studio 2019 プロジェクトファイル削除||メンバー環境確認待ち|
 |[#44226](https://osdn.net/projects/ttssh2/ticket/44226)|設定ダイアログ||プラグインとの連携など設計要素が多い・5.0間に合わない|
-|[#43494](https://osdn.net/projects/ttssh2/ticket/43494)|ウィンドウサイズが定まらない|松尾さん|再現しない|
+|[#43494](https://osdn.net/projects/ttssh2/ticket/43494)|ウィンドウサイズが定まらない|松尾さん|Windows10で再現しない|
 |[#40993](https://osdn.net/projects/ttssh2/ticket/40993)|マクロの文字列変数の最大長の撤廃||5.0間に合わない？|
 |[#39745](https://osdn.net/projects/ttssh2/ticket/39745)|OSC 52 によるクリップボード操作制御シーケンスでのエンコーディング変換||完了|
 |[#39744](https://osdn.net/projects/ttssh2/ticket/39744)|受信漢字コード設定が EUC の時にウィンドウタイトル設定シーケンスで文字化けする||完了|
