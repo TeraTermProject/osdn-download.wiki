@@ -50,7 +50,7 @@ trunk, branches/4-stable の両方で対応する案件
 |[#44226](https://osdn.net/projects/ttssh2/ticket/44226)|設定ダイアログ||プラグインとの連携など設計要素が多い・5.0間に合わない|
 |[#43494](https://osdn.net/projects/ttssh2/ticket/43494)|ウィンドウサイズが定まらない|松尾さん|再現しない|
 |[#40993](https://osdn.net/projects/ttssh2/ticket/40993)|マクロの文字列変数の最大長の撤廃||5.0間に合わない？|
-|[#39745](https://osdn.net/projects/ttssh2/ticket/39745)|OSC 52 によるクリップボード操作制御シーケンスでのエンコーディング変換|松尾|完了|
+|[#39745](https://osdn.net/projects/ttssh2/ticket/39745)|OSC 52 によるクリップボード操作制御シーケンスでのエンコーディング変換||完了|
 |[#39744](https://osdn.net/projects/ttssh2/ticket/39744)|受信漢字コード設定が EUC の時にウィンドウタイトル設定シーケンスで文字化けする||完了|
 |[#39743](https://osdn.net/projects/ttssh2/ticket/39743)|ウィンドウタイトル設定シーケンスでのエンコーディング変換||完了|
 |[#39724](https://osdn.net/projects/ttssh2/ticket/39724)|SSH認証バナーのエンコーディング変換||文字コード変換・間に合う？|
