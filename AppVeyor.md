@@ -13,7 +13,7 @@
 * project [release](https://ci.appveyor.com/project/teraterm/release)
   * slug: release
   * subversion repository: http://svn.osdn.net/svnroot/ttssh2/trunk
-  * .yml: https://osdn.net/projects/ttssh2/scm/svn/blobs/head/trunk/ci_scripts/appveyor_release_bat.yml?export=raw
+  * .yml: https://ttssh2.osdn.jp/tmp/appveyor_release_bat.yml
   * Build worker image: Visual Studio 2022
   * 本当にリリースするときには repository, .yml を "trunk" から "tags/teraterm-5.0" に変更する
 
