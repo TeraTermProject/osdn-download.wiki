@@ -38,7 +38,7 @@ trunk, branches/4-stable の両方で対応する案件
 |[#43829](https://osdn.net/projects/ttssh2/ticket/43829)|キーボード設定ファイルの整理/デフォルトの変更|いわもとさん|対応済み・確認待ち|ここでやるべき|
 |[#48317](https://osdn.net/projects/ttssh2/ticket/48317)|5.0を機に変えるデフォルト値||対応済み|ここでやるべき|
 |[#44709](https://osdn.net/projects/ttssh2/ticket/44709)|鍵生成のデフォルトの変更|いわもとさん|デフォルトの鍵種類を要検討|切りが良い→先送り|
-|[#43655](https://osdn.net/projects/ttssh2/ticket/43655)|SSH2 KEX アルゴリズムと RFC 9142|いわもとさん||切りが良い|
+|[#43655](https://osdn.net/projects/ttssh2/ticket/43655)|SSH2 KEX アルゴリズムと RFC 9142||対応済み|切りが良い|
 |[#43508](https://osdn.net/projects/ttssh2/ticket/43508)|develop.txtの整理|いわもとさん|ほぼ修正済み・trunk は SDK/CIツールについての記述が必要？<br>全員で「リリースはCIツールでよい」の確認はできていない|
 |[#45438](https://osdn.net/projects/ttssh2/ticket/45438)|新しいホスト鍵をknown_hostsに記録しなかった場合にもホスト鍵の更新を確認される|いわもとさん|再現手順わからず|
 |[#45436](https://osdn.net/projects/ttssh2/ticket/45436)|ホスト鍵の通知を自動で受け入れる/無視する設定|いわもとさん|すでに存在する設定項目 [UpdateHostkeys](https://ttssh2.osdn.jp/manual/4/ja/menu/setup-ssh.html#UpdateHostkeys)とは別の設定ですか？|
