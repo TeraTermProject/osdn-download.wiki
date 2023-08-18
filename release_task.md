@@ -36,8 +36,8 @@ trunk, branches/4-stable の両方で対応する案件
 |ID|チケット名|ボール|備考|判断|
 | - | ------- | ---- | -- | -- |
 |[#43829](https://osdn.net/projects/ttssh2/ticket/43829)|キーボード設定ファイルの整理/デフォルトの変更|いわもとさん|対応済み・確認待ち|ここでやるべき|
-|[#48317](https://osdn.net/projects/ttssh2/ticket/48317)|5.0を機に変えるデフォルト値|||ここでやるべき|
-|[#44709](https://osdn.net/projects/ttssh2/ticket/44709)|鍵生成のデフォルトの変更|いわもとさん|デフォルトの鍵種類を要検討|切りが良い|
+|[#48317](https://osdn.net/projects/ttssh2/ticket/48317)|5.0を機に変えるデフォルト値||対応済み|ここでやるべき|
+|[#44709](https://osdn.net/projects/ttssh2/ticket/44709)|鍵生成のデフォルトの変更|いわもとさん|デフォルトの鍵種類を要検討|切りが良い→先送り|
 |[#43655](https://osdn.net/projects/ttssh2/ticket/43655)|SSH2 KEX アルゴリズムと RFC 9142|いわもとさん||切りが良い|
 |[#43508](https://osdn.net/projects/ttssh2/ticket/43508)|develop.txtの整理|いわもとさん|ほぼ修正済み・trunk は SDK/CIツールについての記述が必要？<br>全員で「リリースはCIツールでよい」の確認はできていない|
 |[#45438](https://osdn.net/projects/ttssh2/ticket/45438)|新しいホスト鍵をknown_hostsに記録しなかった場合にもホスト鍵の更新を確認される|いわもとさん|再現手順わからず|
@@ -45,11 +45,11 @@ trunk, branches/4-stable の両方で対応する案件
 |[#46476](https://osdn.net/projects/ttssh2/ticket/46476)|ログデフォルトファイル名に strftime が正しく置換されない||ログ関係,完了|
 |[#46392](https://osdn.net/projects/ttssh2/ticket/46392)|ログファイルのファイル名反映タイミング||ログ関係,完了|
 |[#45591](https://osdn.net/projects/ttssh2/ticket/45591)|KEXのClient Secretの記録|いわもとさん|記録する機能は作成済み・「気付いている問題」があるらしい|
-|[#45439](https://osdn.net/projects/ttssh2/ticket/45439)|知っているホスト鍵のアルゴリズムを優先する|いわもとさん|「やめたほうがいい」と言われている|
+|[#45439](https://osdn.net/projects/ttssh2/ticket/45439)|知っているホスト鍵のアルゴリズムを優先する|いわもとさん|ticketで「やめたほうがいい」と言われている|
 |[#46504](https://osdn.net/projects/ttssh2/ticket/46504)|Visual Studio 2019 プロジェクトファイル削除||メンバー環境確認待ち|
 |[#44226](https://osdn.net/projects/ttssh2/ticket/44226)|設定ダイアログ||プラグインとの連携など設計要素が多い・5.0間に合わない|
 |[#43494](https://osdn.net/projects/ttssh2/ticket/43494)|ウィンドウサイズが定まらない|松尾さん|Windows10で再現しない|
-|[#40993](https://osdn.net/projects/ttssh2/ticket/40993)|マクロの文字列変数の最大長の撤廃||5.0間に合わない？|
+|[#40993](https://osdn.net/projects/ttssh2/ticket/40993)|マクロの文字列変数の最大長の撤廃||5.0間に合わない|
 |[#39745](https://osdn.net/projects/ttssh2/ticket/39745)|OSC 52 によるクリップボード操作制御シーケンスでのエンコーディング変換||完了|
 |[#39744](https://osdn.net/projects/ttssh2/ticket/39744)|受信漢字コード設定が EUC の時にウィンドウタイトル設定シーケンスで文字化けする||完了|
 |[#39743](https://osdn.net/projects/ttssh2/ticket/39743)|ウィンドウタイトル設定シーケンスでのエンコーディング変換||完了|
