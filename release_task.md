@@ -25,7 +25,6 @@ trunk, branches/4-stable の両方で対応する案件
 |[#40995](https://osdn.net/projects/ttssh2/ticket/40995)|Can't login if motd from server after username|[相談中](https://osdn.net/projects/ttssh2/ticket/46471#comment:1412:46471:1675781857)|SSH パケットが 1024 より長いと続きが読まれないために起こっている・認証だけの問題ではないはずだが、遭遇したことはない<br>SSHログインできないのはまずい・できれば直ってほしい<br>認証の時のworkaroundはある（サーバ側の/etc/motdを編集してbannerを短くする・sshd_configでbannerをなくす etc）||
 |[#36109](https://osdn.net/projects/ttssh2/ticket/36109)|rsa-sha2-256, rsa-sha2-512公開鍵アルゴリズムのサポート|いわもとさん|修正済み・未対応残件あり|
 |[#40669](https://osdn.net/projects/ttssh2/ticket/40669)|treeコマンドで文字化けする|いわもとさん|変換する文字がこれだけでよいか要確認|
-|[#40495](https://osdn.net/projects/ttssh2/ticket/40495)|Q & A の充実|要英訳|一区切りした|
 |[#39752](https://osdn.net/projects/ttssh2/ticket/39752)|SSH接続フロー解説の修正|いわもとさん|対応済み・確認待ち|
 |[#44170](https://osdn.net/projects/ttssh2/ticket/44170)|X転送での不正認証データ時のダイアログ|いわもとさん|修正案提案済み・確認待ち|
 |[#44169](https://osdn.net/projects/ttssh2/ticket/44169)|SCPの上書き確認ダイアログ|いわもとさん|修正済み・確認待ち|
@@ -36,9 +35,7 @@ trunk, branches/4-stable の両方で対応する案件
 |ID|チケット名|ボール|備考|判断|
 | - | ------- | ---- | -- | -- |
 |[#43829](https://osdn.net/projects/ttssh2/ticket/43829)|キーボード設定ファイルの整理/デフォルトの変更|いわもとさん|対応済み・確認待ち|ここでやるべき|
-|[#48317](https://osdn.net/projects/ttssh2/ticket/48317)|5.0を機に変えるデフォルト値||対応済み|ここでやるべき|
 |[#44709](https://osdn.net/projects/ttssh2/ticket/44709)|鍵生成のデフォルトの変更|いわもとさん|デフォルトの鍵種類を要検討|切りが良い→先送り|
-|[#43655](https://osdn.net/projects/ttssh2/ticket/43655)|SSH2 KEX アルゴリズムと RFC 9142||対応済み|切りが良い|
 |[#43508](https://osdn.net/projects/ttssh2/ticket/43508)|develop.txtの整理|いわもとさん|ほぼ修正済み・trunk は SDK/CIツールについての記述が必要？<br>全員で「リリースはCIツールでよい」の確認はできていない|
 |[#45438](https://osdn.net/projects/ttssh2/ticket/45438)|新しいホスト鍵をknown_hostsに記録しなかった場合にもホスト鍵の更新を確認される|いわもとさん|再現手順わからず|
 |[#45436](https://osdn.net/projects/ttssh2/ticket/45436)|ホスト鍵の通知を自動で受け入れる/無視する設定|いわもとさん|すでに存在する設定項目 [UpdateHostkeys](https://ttssh2.osdn.jp/manual/4/ja/menu/setup-ssh.html#UpdateHostkeys)とは別の設定ですか？|
