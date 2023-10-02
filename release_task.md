@@ -15,9 +15,10 @@ trunk, branches/4-stable の両方で対応する案件
 
 |ID|チケット名|ボール|備考|判断|
 | - | ------- | ---- | -- | -- |
-| [#8](https://github.com/TeraTermProject/osdn-download/issues/8) |Rekeyが正しく行われない||[r10943](https://osdn.net/projects/ttssh2/scm/svn/commits/10943)で修正したが、[#36111](https://osdn.net/projects/ttssh2/ticket/36111)の修正[r10949](https://osdn.net/projects/ttssh2/scm/svn/commits/10949)も必要？|
-|[#47320](https://osdn.net/projects/ttssh2/ticket/47320) [#15](https://github.com/TeraTermProject/osdn-download/issues/15)|SCP受信が全ファイル内容をバッファしている？||なぜだか書き込みを行っているssh_scp_receive_thread()に来ない|
 |[#45625](https://osdn.net/projects/ttssh2/ticket/45625)|ANSIColor[] 1-7, 9-15 の入れ替え処理の変更|いわもとさん|trunkを修正済み<br>trunk は互換性を失っているのか、4は対応しないのか、確認待ち|互換性の話なので要確認|
+|[#8](https://github.com/TeraTermProject/osdn-download/issues/8) |Rekeyが正しく行われない||[r10943](https://osdn.net/projects/ttssh2/scm/svn/commits/10943)で修正した。<br>[#36111](https://osdn.net/projects/ttssh2/ticket/36111)の修正[r10949](https://osdn.net/projects/ttssh2/scm/svn/commits/10949)も必要だった。<br>さらに「Rekey中のデータ送信を捨てている」問題がある。|リリースに含める？|
+|[#47320](https://osdn.net/projects/ttssh2/ticket/47320) [#15](https://github.com/TeraTermProject/osdn-download/issues/15)|SCP受信が全ファイル内容をバッファしている？||なぜだか書き込みを行っているssh_scp_receive_thread()に来ない|リリースに含める？|
+|[#17](https://github.com/TeraTermProject/osdn-download/issues/17)|SCP時に標準エラー出力への出力が有るとSCPが行えない|||リリースに含める？|
 |[#40995](https://osdn.net/projects/ttssh2/ticket/40995)|Can't login if motd from server after username|[相談中](https://osdn.net/projects/ttssh2/ticket/46471#comment:1412:46471:1675781857)|SSH パケットが 1024 より長いと続きが読まれないために起こっている・認証だけの問題ではないはずだが、遭遇したことはない<br>SSHログインできないのはまずい・できれば直ってほしい<br>認証の時のworkaroundはある（サーバ側の/etc/motdを編集してbannerを短くする・sshd_configでbannerをなくす etc）||
 |[#36109](https://osdn.net/projects/ttssh2/ticket/36109)|rsa-sha2-256, rsa-sha2-512公開鍵アルゴリズムのサポート|いわもとさん|修正済み・未対応残件あり|
 |[#40669](https://osdn.net/projects/ttssh2/ticket/40669)|treeコマンドで文字化けする|いわもとさん|変換する文字がこれだけでよいか要確認|
